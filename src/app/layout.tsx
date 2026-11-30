@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Providers from "@/app/providers";
 import AppFooter from "@/components/layouts/AppFooter";
+import CloudflareAnalytics from "@/components/layouts/CloudflareAnalytics";
 import { Suspense } from "react";
 import AppHeader from "@/components/layouts/AppHeader";
 import MyTeamsStrip from "@/features/favorites/components/MyTeamsStrip";
@@ -76,6 +77,7 @@ export default function RootLayout({
           </div>
         </Providers>
         <Analytics />
+        <CloudflareAnalytics />
         <SpeedInsights />
       </body>
     </html>
